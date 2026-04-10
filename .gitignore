@@ -1,0 +1,41 @@
+# OS Files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE & Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Node modules (if using npm)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Deployment
+.env
+.env.local
+.env.*.local
+
+# Cache
+.cache/
+*.tmp
+
+# Build files
+dist/
+build/
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# System files
+._*
+.AppleDouble
+.LSOverride
